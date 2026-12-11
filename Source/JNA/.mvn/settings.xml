@@ -1,12 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-
-    SPDX-License-Identifier: MIT
-    See LICENSE file for details.
-
-    Copyright 2010-2026 The Waffle Project Contributors: https://github.com/Waffle/waffle/graphs/contributors
-
--->
 <settings xmlns="http://maven.apache.org/SETTINGS/1.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.2.0 https://maven.apache.org/xsd/settings-1.2.0.xsd">
 
@@ -16,6 +8,9 @@
       <id>central</id>
       <username>${env.CI_DEPLOY_USERNAME}</username>
       <password>${env.CI_DEPLOY_PASSWORD}</password>
+      <repositoryOrigins>
+        <repositoryOrigin>https://central.sonatype.com</repositoryOrigin>
+      </repositoryOrigins>
     </server>
 
     <!-- Used for gh-pages-scm publish via maven-scm-publish-plugin -->
@@ -37,6 +32,9 @@
     <server>
       <id>nvd</id>
       <password>${env.NVD_API_KEY}</password>
+      <repositoryOrigins>
+        <repositoryOrigin>https://services.nvd.nist.gov</repositoryOrigin>
+      </repositoryOrigins>
     </server>
   </servers>
 
